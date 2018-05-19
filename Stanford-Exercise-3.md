@@ -9,4 +9,7 @@ and ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exe
 However in this instance, instead of performing individual vector component calculations and summing over them, I decided to perform matrix operations to give a more succinct answer. 
 
 
-Now let's move on to the examination of relationship between the Cost function (J(Θ)), alpha and the convergence. 
+Now let's move on to the examination of relationship between the Cost function (J(Θ)), alpha and the convergence. An initial value of alpha was chosen of .7 and the gradient descent method was run for 50 iterations, for each iteration J(Θ) was calculated and stored in a vector J. Then the values of J were plotted against the number of the iteration. The following are several plots of J against the number of iterations for various alpha values to help determine the most effective learning rate (alpha).
+
+
+
