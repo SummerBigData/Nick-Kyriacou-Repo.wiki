@@ -9,4 +9,4 @@ and ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exe
 However in this instance, instead of performing individual vector component calculations and summing over them, I decided to perform matrix operations to give a more succinct answer. 
 
 
-Now let's move on to the examination of relationship between the Cost function (J
+Now let's move on to the examination of relationship between the Cost function (J(Θ)), alpha and the convergence. 
