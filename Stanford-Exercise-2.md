@@ -13,11 +13,14 @@ And the batch gradient descent update rule (with an alpha of 0.07):
 ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex2/img7.png)
 
 The Theta vector was initialized to 0 and after one iteration the theta_0 and theta_1 values were recorded as follows: 
+Theta_0 = 0.074528023822
+Theta_1 = 0.380021672508
 
 The following is a scatter plot with a superimposed line of best fit using the theta_0 and theta_1 values of 0.0745 and 0.3800 respectively.
 
 Next the gradient descent process was repeated 1500 times until convergence and the following theta_0 and theta_1 were achieved: 
-
+Theta_0 = 0.75011319593
+Theta_1 = 0.0638901376215
 
 Here is a scatter plot of the data with the linear regression line superimposed with the final theta_0 and theta_1 values of 0.7502 and 0.0639 respectively. 
 
