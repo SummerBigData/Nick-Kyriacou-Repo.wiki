@@ -1,5 +1,7 @@
 This first exercise that we did provided an introduction to linear regression and to the method of gradient descent. Initially we were given some data for ages of boys between 2-8 years old and their respective heights (in meters). There were 50 total sets of data points. The code for this exercise and all assorted images can be found here: 
+
 https://github.com/SummerBigData/Nick-Kyriacou-Repo/tree/master/Exercise_2
+
 Here is a scatter plot of the data:
  
 
