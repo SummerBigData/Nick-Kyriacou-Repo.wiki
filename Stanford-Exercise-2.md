@@ -18,7 +18,8 @@ The Theta vector was initialized to 0 and after one iteration the theta_0 and th
 
  Theta_1 = 0.380021672508
 
-The following is a scatter plot with a superimposed line of best fit using the theta_0 and theta_1 values of 0.0745 and 0.3800 respectively.
+
+
 
 Next the gradient descent process was repeated 1500 times until convergence and the following theta_0 and theta_1 were achieved: 
 
@@ -28,6 +29,12 @@ Theta_1 = 0.0638901376215
 
 Here is a scatter plot of the data with the linear regression line superimposed with the final theta_0 and theta_1 values of 0.7502 and 0.0639 respectively. 
 
-
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_1/Line_of_Best_Fit.png)
 
 Finally the cost function (J(Θ)) was plotted as a 3D surface plot. This helps up to better visualize the relationship between the parameters Θ(0) and Θ(1). To provide a check of our work we can see that there is a minimum around the region of theta_0 = 0.7502 and theta_1 = 0.0639. 
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_1/Cost_Density_Surface_Plot.png)
+
+Additionally there is a contour plot for the cost function:
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_1/Cost_Function_Contour_Plot.png)
