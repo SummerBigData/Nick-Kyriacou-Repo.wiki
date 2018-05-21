@@ -6,8 +6,20 @@ As in Exercise 2, the gradient descent method was repeated (Shown again in its g
 
 and ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex3/img8.png)
 
-However in this instance, instead of performing individual vector component calculations and summing over them, I decided to perform matrix operations to give a more succinct answer. 
+For 100 iterations at an alpha value of 1 the following Theta values were calculated:
 
+Theta(0) = 340412
+Theta(1) = 109447
+Theta(2) = -6578.35
+
+These match the correct (given) answers quite well which is a good indication of the success of our gradient descent.
+Next when applying the Normal Solutions method we achieve starkly different Theta values. This is because the features don't need to be scaled when using the normal solutions method.
+
+Theta(0) = 89597.9095
+Theta(1) = 139.21067
+Theta(2) = -8738.01911
+
+In each case of Theta values given (using scaled and un-scaled input features respectively) the prediction for a house price with 3 bedrooms and 1650 square feet is given as $293081.45767 as is predicted.
 
 Now let's move on to the examination of relationship between the Cost function (J(Θ)), alpha and the convergence. An initial value of alpha was chosen of .7 and the gradient descent method was run for 50 iterations, for each iteration J(Θ) was calculated and stored in a vector J. Then the values of J were plotted against the number of the iteration. The following are several plots of J against the number of iterations for various alpha values to help determine the most effective learning rate (alpha).
 
