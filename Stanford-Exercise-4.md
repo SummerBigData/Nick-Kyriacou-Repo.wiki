@@ -34,3 +34,8 @@ Theta_2 = 0.1589
 Note that the Theta values changed very little after about 4 iterations and they match the answer key as expected.
 Next is a plot of the Cost function (J(Θ)) against the Iteration Number. Notice how it drops suddenly (almost converges after 1 iteration) and approximately converges to its minimum after about 5 repetitions.
 
+
+Next the decision boundary line was plotted:
+
+
+Finally the Probability that a student with a first exam score of 20 and a second exam score of 80 was NOT admitted to the college was calculated to be: 66.8%
