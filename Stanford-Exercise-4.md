@@ -9,8 +9,11 @@ In this exercise we were given a set of data with 80 training sets that consiste
 
 All the code written and pictures used for this exercise can be found here:
 
+https://github.com/SummerBigData/Nick-Kyriacou-Repo/tree/master/Exercise_3
+
 The following is a scatter plot of the Exam 1 and 2 scores of students who were either accepted or rejected into a college.
 
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_3/Initial_Data_Plot.png)
 
 Next, logistic regression was implemented using the following hypothesis, cost, update rule, gradient, and Hessian functions respectively: 
 
