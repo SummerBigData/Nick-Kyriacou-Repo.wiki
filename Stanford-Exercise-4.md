@@ -1,4 +1,5 @@
 **Logistic Regression and Newton's Method**
+
 In this exercise we were given a set of data with 80 training sets that consisted of the set of student's scores on two standardized exams and whether or not the student was admitted into a college. Several of the objectives were to: 
 * Take the provided data and calculate the line that best seperates the data. 
 * Plot the line on the data
