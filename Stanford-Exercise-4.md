@@ -32,3 +32,5 @@ Theta_1 = 0.1483
 Theta_2 = 0.1589
 
 Note that the Theta values changed very little after about 4 iterations and they match the answer key as expected.
+Next is a plot of the Cost function (J(Θ)) against the Iteration Number. Notice how it drops suddenly (almost converges after 1 iteration) and approximately converges to its minimum after about 5 repetitions.
+
