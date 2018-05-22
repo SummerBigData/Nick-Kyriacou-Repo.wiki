@@ -1,1 +1,34 @@
-Hello
+**Logistic Regression and Newton's Method**
+In this exercise we were given a set of data with 80 training sets that consisted of the set of student's scores on two standardized exams and whether or not the student was admitted into a college. Several of the objectives were to: 
+* Take the provided data and calculate the line that best seperates the data. 
+* Plot the line on the data
+* plot the cost function vs. number of iterations. 
+* Calculate the best theta values 
+* Calculate what percent chance a student who scores x1 = 20, x2 = 80 has on passing the final.
+
+All the code written and pictures used for this exercise can be found here:
+
+The following is a scatter plot of the Exam 1 and 2 scores of students who were either accepted or rejected into a college.
+
+
+Next, logistic regression was implemented using the following hypothesis, cost, update rule, gradient, and Hessian functions respectively: 
+
+![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex4/img5.png)
+
+![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex4/img8.png)
+
+![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex4/img9.png)
+
+![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex4/img10.png)
+
+![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex4/img11.png)
+
+Using Newton's Method it was determined that the final values of theta achieved (after about 20 iterations) were:
+
+Theta_0 = -16.379
+
+Theta_1 = 0.1483
+ 
+Theta_2 = 0.1589
+
+Note that the Theta values changed very little after about 4 iterations and they match the answer key as expected.
