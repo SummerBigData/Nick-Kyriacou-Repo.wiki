@@ -1,11 +1,11 @@
 **Logistic Regression and Newton's Method**
 
 In this exercise we were given a set of data with 80 training sets that consisted of the set of student's scores on two standardized exams and whether or not the student was admitted into a college. Several of the objectives were to: 
-* Take the provided data and calculate the line that best seperates the data. 
+* Take the provided data and calculate the line that best separates the data 
 * Plot the line on the data
 * Plot the cost function vs. number of iterations. 
 * Calculate the best theta values 
-* Calculate what percent chance a student who scores x1 = 20, x2 = 80 has on passing the final.
+* Calculate what percent chance a student who scores x1 = 20, x2 = 80 has on passing the final
 
 All the code written and pictures used for this exercise can be found here:
 
