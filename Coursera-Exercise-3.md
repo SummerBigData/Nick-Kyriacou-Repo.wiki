@@ -3,6 +3,7 @@
 In this exercise I implemented one-vs-all logistic regression and neural networks to recognize hand-written digits. I used regularized logistic regression and neural networks to recognize handwritten digits (from 0 to 9).
  
 The codes and plots made for this exercise can be found here: 
+https://github.com/SummerBigData/Nick-Kyriacou-Repo/tree/master/Exercise_4_Coursera
 
 Initially I had to write several function, including a function that calculated the sigmoid given theta and the inputs, a function that calculated the regularized cost function and one that calculated the gradient of the regularized cost function. 
 
@@ -16,7 +17,6 @@ These functions were as follows:
 
 
 The following is the picture outputted from a function i wrote that creates a list of binary digits from the training examples:
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/List_of_Handwritten_Digits.png)
 
 Now here is a histogram of all the percentages that numbers were correctly identified with differing values of lambda using regularized logistic regression:
