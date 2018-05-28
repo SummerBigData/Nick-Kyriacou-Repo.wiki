@@ -21,6 +21,9 @@ The following is the picture outputted from a function i wrote that creates a li
 
 Now here is a histogram of all the percentages that numbers were correctly identified with differing values of lambda using regularized logistic regression:
 
+![](https://files.slack.com/files-pri/TAU96CSUD-FAWP0K132/image.png)
+
+
 Note that as expected for higher lambdas something something something because of overfitting
 
 
