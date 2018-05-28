@@ -18,3 +18,21 @@ These functions were as follows:
 The following is the picture outputted from a function i wrote that creates a list of binary digits from the training examples:
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/List_of_Handwritten_Digits.png)
+
+Now here is a histogram of all the percentages that numbers were correctly identified with differing values of lambda using regularized logistic regression:
+
+Note that as expected for higher lambdas something something something because of overfitting
+
+
+The next step in this exercise was to implement Neural Networks with an input layer, a hidden layer, and an output layer, using a set of weights given to us by Coursera. The following is the output of the percentages each number was guessed correctly using their sets of weights. All values are higher than 95% with 9 being the digit most easily identified.
+
+ 0 = [98.2]
+ 1 = [97. ]
+ 2 = [96. ]
+ 3 = [96.8]
+ 4 = [98.4]
+ 5 = [98.6]
+ 6 = [97. ]
+ 7 = [98.2]
+ 8 = [95.8]
+ 9 = [99.2]
