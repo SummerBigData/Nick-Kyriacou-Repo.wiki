@@ -55,21 +55,12 @@ Finally, just for fun, I took 10 instances of the digitization of each unit of t
 
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_0_Hidden_Layer.png)
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_1_Hidden_Layer.png)
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_2_Hidden_Layer.png)
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_3_Hidden_Layer.png)
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_4_Hidden_Layer.png)
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_5_Hidden_Layer.png)
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_6_Hidden_Layer.png)
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_7_Hidden_Layer.png)
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_8_Hidden_Layer.png)
-
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/Digit_9_Hidden_Layer.png)
