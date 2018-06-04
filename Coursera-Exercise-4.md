@@ -45,3 +45,4 @@ Percentages each number was guessed correctly using a neural network
 After it was deemed the program was working correctly the next step was to move onto the MNIST Dataset
 
 **MNIST DATASET**
+For the MNIST Data-set we are given 60,000 training examples and 10,000 test examples. Each example is a 28x28 pixel instead of the 20x20 pixel previously used so we must reshape the number of features and units in our hidden layer for this exercise. The input (x) array was reshaped to be a (60000,784) and the size of the hidden layer is now a 36 units long array, as opposed to the previous 25, (26 with the bias element added in).
