@@ -8,6 +8,7 @@ A Neural Network of 3 layers was created. The first layer was the input layer. T
 Hypothesis: ![](http://deeplearning.stanford.edu/wiki/images/math/b/b/3/bb3791d463b832a88731b94f1d8e5279.png)
 
 Regularized Cost Function: ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex5/img33.png)
+
 Finally the BackPropagation algorithm was implemented in order to calculate the gradient of the cost function that was to be used in Minimizing the cost function. For those unfamiliar with Backpropagation the following [WIKIPEDIA](https://en.wikipedia.org/wiki/Backpropagation) page gives an excellent discussion of the algorithm. 
 
 
