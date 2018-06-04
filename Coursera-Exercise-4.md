@@ -10,9 +10,10 @@ Hypothesis: ![](http://deeplearning.stanford.edu/wiki/images/math/b/b/3/bb3791d4
 Regularized Cost Function: ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex5/img33.png)
 
 Finally the BackPropagation algorithm was implemented in order to calculate the gradient of the cost function that was to be used in Minimizing the cost function. For those unfamiliar with Backpropagation the following [WIKIPEDIA](https://en.wikipedia.org/wiki/Backpropagation) page gives an excellent discussion of the algorithm. 
-After correctly setting up and implementing the Backpropagation algorithm. The Scipy.optimize.minimize function was utilized to generate the Theta values (parameters to fit our hypothesis) such that the cost function would be lowered to its smallest possible value. This was done two times. Once using the initial set of weights given to us and the second time by using a randomly generated set of weights. 
 
 
 **BACKPROPOGATION**
 
 **RESULTS**
+After correctly setting up and implementing the Backpropagation algorithm. The Scipy.optimize.minimize function was utilized to generate the Theta values (parameters to fit our hypothesis) such that the cost function would be lowered to its smallest possible value. This was done two times. Once using the initial set of weights given to us and the second time by using a randomly generated set of weights. The value of the cost function was printed out as follows:
+The associated percentages each digit was guessed correctly were:
