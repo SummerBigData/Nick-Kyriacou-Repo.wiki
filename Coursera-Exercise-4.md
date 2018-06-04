@@ -18,6 +18,18 @@ Finally the BackPropagation algorithm was implemented in order to calculate the 
 After correctly setting up and implementing the Backpropagation algorithm. The Scipy.optimize.minimize function was utilized to generate the Theta values (parameters to fit our hypothesis) such that the cost function would be lowered to its smallest possible value. This was done two times. Once using the initial set of weights given to us and the second time by using a randomly generated set of weights. The value of the cost function was printed out as follows:
 The associated percentages each digit was guessed correctly were:
 
+('Lowest cost function ', '1.087816481757174')
+Percentages each number was guessed correctly using a neural network
+[[95.6]
+ [97.4]
+ [82.6]
+ [85.4]
+ [85.8]
+ [64.6]
+ [93.6]
+ [88.6]
+ [85. ]
+ [80. ]]
 
 After it was deemed the program was working correctly the next step was to move onto the MNIST Dataset
 
