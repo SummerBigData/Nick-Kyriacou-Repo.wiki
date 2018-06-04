@@ -21,6 +21,7 @@ The associated percentages each digit was guessed correctly were:
 ('Lowest cost function ', '1.087816481757174')
 
 Percentages each number was guessed correctly using a neural network
+
 [[95.6]
 
  [97.4]
