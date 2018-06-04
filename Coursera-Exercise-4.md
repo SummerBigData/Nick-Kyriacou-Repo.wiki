@@ -19,16 +19,26 @@ After correctly setting up and implementing the Backpropagation algorithm. The S
 The associated percentages each digit was guessed correctly were:
 
 ('Lowest cost function ', '1.087816481757174')
+
 Percentages each number was guessed correctly using a neural network
 [[95.6]
+
  [97.4]
+
  [82.6]
+
  [85.4]
+
  [85.8]
+
  [64.6]
+
  [93.6]
+
  [88.6]
+
  [85. ]
+
  [80. ]]
 
 After it was deemed the program was working correctly the next step was to move onto the MNIST Dataset
