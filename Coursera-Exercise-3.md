@@ -25,7 +25,7 @@ Now here is a histogram of all the percentages that numbers were correctly ident
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Exercise_4_Coursera/image.png)
 
 
-Note that as expected for smaller lambdas the percentages correctly guessed becomes increasingly better (closer and closer to 100%) which is to be expected because this represents an attempt to over fit the model. Also note that the legend entries for lambda = 0.1 and .01 are switched such that 
+Note that as expected for smaller lambdas the percentages correctly guessed becomes increasingly better (closer and closer to 100%) which is to be expected because this represents an attempt to over fit the model. Also note that the legend entries for lambda = 0.1 and .01 are switched such that the orange bar corresponds to lambda = 0.1 and the grey bar for lambda = 0.01.
 
 The next step in this exercise was to implement Neural Networks with an input layer, a hidden layer, and an output layer, using a set of weights given to us by Coursera. The following is the output of the percentages each number was guessed correctly using their sets of weights. All values are higher than 95% with 9 being the digit most easily identified.
 
