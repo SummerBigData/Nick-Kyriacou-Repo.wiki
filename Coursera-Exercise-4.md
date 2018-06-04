@@ -1,0 +1,2 @@
+**Neural Networks Continued**
+In this weeks exercise I learned how to train Neural Networks. I gained experience implementing the backpropagation algorithm to train my Neural Network to minimize the cost function. 
