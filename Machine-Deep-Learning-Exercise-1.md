@@ -4,3 +4,5 @@ An auto encoder neural network is an unsupervised learning algorithm that applie
 The following is a picture of one of the input images: 
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Random_8x8_pixel.png)
+
+So far I have implemented my Sparsity Cost function and Back-propagation and am currently working through some bugs. The next steps once I fix these bugs is to check that my gradient outputted is quite low. And also to normalize my data between 0 and 1, because some of the input pixels have values from -1 to 1. Afterwards I should be able to provide pictures of the input and output images of the Sparse Auto-encoder to show that they are roughly equal. 
