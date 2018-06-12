@@ -25,3 +25,29 @@ Avg. Error = 0.3172
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_1.0_Beta_1.0_Rho_0.05_Input_Hidden_Output_Layers.png)
 Avg. Error = 0.3167
+
+As one can see from these pictures all the output layers look exactly the same and there is a very very high average error (circa 30%)!!. Thus this was indicative that my sparsity parameter was too high and once lowering it I achieved much better results. Show below: 
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_0.0001_Beta_1.0_Rho_0.01_Input_Hidden_Output_Layers.png)
+Avg. Error = 0.1079
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_0.001_Beta_1.0_Rho_0.01_Input_Hidden_Output_Layers.png)
+Avg. Error = 0.2689 (odd that it is so high)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_0.01_Beta_1.0_Rho_0.01_Input_Hidden_Output_Layers.png)
+Avg. Error = 0.1094
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_0.1_Beta_1.0_Rho_0.01_Input_Hidden_Output_Layers.png)
+Avg. Error = .1258
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_1.0_Beta_1.0_Rho_0.01_Input_Hidden_Output_Layers.png)
+Avg. Error = 0.1560
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_10.0_Beta_1.0_Rho_0.01_Input_Hidden_Output_Layers.png)
+Avg. Error = 0.2693
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_100.0_Beta_1.0_Rho_0.01_Input_Hidden_Output_Layers.png)
+Avg. Error = 0.2645
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_1000.0_Beta_1.0_Rho_0.01_Input_Hidden_Output_Layers.png)
+Avg. Error = 0.2652
