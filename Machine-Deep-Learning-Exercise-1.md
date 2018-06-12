@@ -5,4 +5,23 @@ The following is a picture of one of the input images:
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Random_8x8_pixel.png)
 
-So far I have implemented my Sparsity Cost function and Back-propagation and am currently working through some bugs. The next steps once I fix these bugs is to check that my gradient outputted is quite low. And also to normalize my data between 0 and 1, because some of the input pixels have values from -1 to 1. Afterwards I should be able to provide pictures of the input and output images of the Sparse Auto-encoder to show that they are roughly equal. 
+
+When implementing gradient check to test my back propagation algorithm I achieve an extremely low value of ~1.057485e-05, thus I will proceed accordingly. 
+**RESULTS**
+An important feature to note is that all the data must be normalized to values between 0 and 1 because those are the ranges of values that the sigmoid produces. 
+
+Borrowing excepts of Suren's Code I was able to produce the following images of the initial input units, activation units of the hidden layers, and output units. The purpose of this exercise is to create and show output images that are roughly equal to their inputs. Initially when implementing this section of the exercise I was achieving output images that all looked exactly the same and I was quite puzzled (and frustrated) by this! However I realized, that the sparsity parameter (Rho) was extremely sensitive and my initial value of 0.05 was far too high! Better results were achieved with a value of Rho = 0.01. To develop a reliable measurement of how closely my inputs matched my outputs, I used the same method as Suren and Matt by calculating the average deviation of each sample. This is expressed in the following equation. 
+
+![](https://raw.githubusercontent.com/SummerBigData/SurenRepo/master/SparseAutoEnc/ErrEquationBetter.png)
+
+The following are pictures of the input units, hidden layer activation units, and output units. Each picture will be accompanied by its associated average deviation from the input.
+**Firstly are the pictures generated when Rho = 0.05**
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_0.0001_Beta_1.0_Rho_0.05_Input_Hidden_Output_Layers.png)
+Avg. Error = 0.2987
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_0.01_Beta_1.0_Rho_0.05_Input_Hidden_Output_Layers.png) 
+Avg. Error = 0.3172
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_1.0_Beta_1.0_Rho_0.05_Input_Hidden_Output_Layers.png)
+Avg. Error = 0.3167
