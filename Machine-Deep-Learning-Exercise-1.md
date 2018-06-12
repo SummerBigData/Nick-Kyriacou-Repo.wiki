@@ -51,3 +51,6 @@ Avg. Error = 0.2645
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/Lambda_1000.0_Beta_1.0_Rho_0.01_Input_Hidden_Output_Layers.png)
 Avg. Error = 0.2652
+
+Here is a visualization of the input that would maximally activate one of the nodes in our hidden layer. 
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Sparse_Auto_Encoder/Picture_Folder/activations_for_node_hidden_layerLamb_1_Beta_1.0_Rho_0.01.png)
