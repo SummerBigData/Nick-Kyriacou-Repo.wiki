@@ -23,4 +23,10 @@ For a Rho = 0.05
 
 For Rho = 0.01 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_10_Beta_0.01_Rho_0.01.png)
 
-As we can see the Rho of (0.05) gives us much better results than anything higher or lower. The next step was to fix this Rho value and change for different lambda values to see which value gave us the best visualization image. 
+As we can see the Rho of (0.05) gives us much better results than anything higher or lower. The next step was to fix this Rho value and change for different lambda values to see which value gave us the best visualization image.
+
+
+Thus alternating different lambda values while keeping Rho and Beta fixed we created the following image: (If difficult to read then look at each individual picture.
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Beta_1.0_Rho_0.05.jpg)
+
+From here it was determined that a lambda of 100 obtained the best weights. 
