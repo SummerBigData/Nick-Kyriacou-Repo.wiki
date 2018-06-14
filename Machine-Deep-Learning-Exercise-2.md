@@ -30,3 +30,5 @@ Thus alternating different lambda values while keeping Rho and Beta fixed we cre
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Beta_1.0_Rho_0.05.jpg)
 
 From here it was determined that a lambda of 100 obtained the best weights. Afterwards the next step that I am currently doing is to implement the softmax regression and train the W_2 and B_2 weights on 0-4 MNIST digits. Then to see if we can correctly guess the images. 
+
+Currently we are looking at processing images for Rho = 0.05, Lambda = 1.0 or Lambda = 100.0 and changing Beta
