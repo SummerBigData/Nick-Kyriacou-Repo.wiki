@@ -14,3 +14,13 @@ The following are images of the hypothesis function, cost, and danfkadnfa
 So far we have correctly optimized Weights W_1 and B_1 on the 5-9 digit training set. After Optimizing these weights the next step was to visualize the activation units of the hidden layer by plotting the inputs given by the following formula: 
 
 ![](https://github.com/SummerBigData/MattRepo/raw/master/StanfordSparseAutoencoder/images/maxactivationeqsmallerer.png)
+
+Theoretically we should see pen-strokes in our image template. However, varying the parameters Beta, Lambda, and Rho will all provide different images. Thus a series of tests had to be done to determine the best possible Beta, Lambda, and Rho parameters. The first step was to determine the proper Rho.  The following are pictures for several different values of Rho. 
+For a Rho = 0.1 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_55_Beta_3_Rho_0.1.png)
+
+For a Rho = 0.05 
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_1_Beta_1.0_Rho_0.05.png)
+
+For Rho = 0.01 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_10_Beta_0.01_Rho_0.01.png)
+
+As we can see the Rho of (0.05) gives us much better results than anything higher or lower. The next step was to fix this Rho value and change for different lambda values to see which value gave us the best visualization image. 
