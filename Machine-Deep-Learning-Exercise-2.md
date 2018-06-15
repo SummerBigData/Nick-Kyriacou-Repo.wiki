@@ -60,7 +60,7 @@ Second)  Lambda = 1.0 & Rho = 0.05
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_1_Beta_0.01_Rho_0.05.png)
 Beta = 0.01
 
-https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_1_Beta_0.1_Rho_0.05.png
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_1_Beta_0.1_Rho_0.05.png)
 Beta = 0.1
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_1_Beta_10_Rho_0.05.png)
