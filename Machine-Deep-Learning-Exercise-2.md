@@ -8,7 +8,7 @@ The purpose of this exercise is to build a classifier for handwritten digits usi
 
 In more concrete terms, for each training example in the labeled data-set. We forward propagated to obtain the activation of the hidden units a_2.  The ultimate goal is to distinguish between the digits from 0 to 4. Digits 5:9 were used as our unlabeled data-set to learn the features and obtain our W and B activation weights. Then a labeled data-set with the digits 0 to 4 was used to train the softmax classifier.  
 
-The following are images of the hypothesis function, cost, and danfkadnfa
+The following are images of the hypothesis function, regularized cost, and gradient of the cost function
 The hypothesis function for the softmax regression is: 
 
 ![](https://camo.githubusercontent.com/130284e56266216e509cf5a6ff129c912fbdb338/687474703a2f2f646565706c6561726e696e672e7374616e666f72642e6564752f77696b692f696d616765732f6d6174682f612f632f302f61633031646563343361663130313364386234663832323862633130636534322e706e67)
