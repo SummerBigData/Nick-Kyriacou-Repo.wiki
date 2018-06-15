@@ -60,3 +60,5 @@ UPDATE: The code has finished running and here are the plots. They will be poste
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/machine_learning_ex4/Different_Lambdas_50000_training_size_25_length_hidden.png)
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/machine_learning_ex4/Different_Lambdas_60000_training_size_25_length_hidden.png)
+
+Initially the high lambda values (1000,100) perform quite poorly and are indicative of underfitting on the model, however as expected when we increase the training sample size we can combat this underfitting and the performance increases. 
