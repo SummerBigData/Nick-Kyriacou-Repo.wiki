@@ -52,3 +52,11 @@ UPDATE: The code has finished running and here are the plots. They will be poste
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/machine_learning_ex4/Different_Lambdas_10000_training_size_25_length_hidden.png)
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/machine_learning_ex4/Different_Lambdas_20000_training_size_25_length_hidden.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/machine_learning_ex4/Different_Lambdas_30000_training_size_25_length_hidden.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/machine_learning_ex4/Different_Lambdas_40000_training_size_25_length_hidden.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/machine_learning_ex4/Different_Lambdas_50000_training_size_25_length_hidden.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/machine_learning_ex4/Different_Lambdas_60000_training_size_25_length_hidden.png)
