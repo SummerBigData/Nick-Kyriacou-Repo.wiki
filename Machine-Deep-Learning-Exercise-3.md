@@ -9,3 +9,5 @@ The difference between working with greyscale images and translating to colored 
 The sparse autoencoder learned features on 100,000 small 8x8 patches that were sampled from the larger 96x96 STL-10 images. The parameters of the autoencoder were as follows. There were 192 features learned for each input (this corresponds to 8x8 patch x 3 (RGB pixels). The size of the hidden layer was 400 units. Once the cost function was minimized by first ensuring that the cost and back propagation functions were working correctly we plotted the inputs that maximally activated the hidden unit. The following is the Visualization of the features which look like edges and color gradients.
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Linear_Decoders_With_Auto_Encoders/Picture_folder/activations_for_node_hidden_layer_Lamb_0.003_Beta_5.0_Rho_0.035.png)
+
+The parameters used for this were Lambda = 0.003, Beta = 5.0 and Rho = 0.035
