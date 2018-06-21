@@ -10,4 +10,4 @@ The sparse autoencoder learned features on 100,000 small 8x8 patches that were s
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Linear_Decoders_With_Auto_Encoders/Picture_folder/activations_for_node_hidden_layer_Lamb_0.003_Beta_5.0_Rho_0.035.png)
 
-The parameters used for this were Lambda = 0.003, Beta = 5.0 and Rho = 0.035
+The parameters used for this were Lambda = 0.003, Beta = 5.0 and Rho = 0.035. This matches the parameters given to us in the instructions
