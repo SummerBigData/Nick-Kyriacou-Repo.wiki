@@ -67,3 +67,29 @@ Beta = 0.1
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_1_Beta_10_Rho_0.05.png)
 Beta = 10
+
+
+
+
+############################## UPDATED WIKI SECTION #######################################
+After making some small updates to my cost function for my sparse auto encoder, I have received even better visualizations of the keystrokes which I will show here. All of these visualizations use Rho = 0.05
+
+For Lambda = 10, Beta = 0.8
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_10_Beta_0.8_Rho_0.05.png)
+
+For Lambda = 100, Beta = 0.3 
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_100_Beta_0.3_Rho_0.05.png)
+
+For Lambda = 10, Beta = 0.3
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_10_Beta_0.3_Rho_0.05.png)
+
+For Lambda = 100, Beta = 0.03
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_100_Beta_0.03_Rho_0.05.png)
+
+For Lambda = 10, Beta = 1.0
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_10_Beta_1.0_Rho_0.05.png)
