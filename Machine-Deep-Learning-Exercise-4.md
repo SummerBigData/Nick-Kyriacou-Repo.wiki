@@ -11,3 +11,5 @@ The following is a grid of 30 randomly sampled Training Images:
 Next is a grid of 30 randomly sampled Test Images: 
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Convolution_AND_Pooling/Picture_folder/30_Sample_Test_Images.png)
+
+Next I am working to implement my convolution.
