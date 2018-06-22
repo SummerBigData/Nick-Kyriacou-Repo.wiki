@@ -93,3 +93,13 @@ For Lambda = 100, Beta = 0.03
 For Lambda = 10, Beta = 1.0
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_10_Beta_1.0_Rho_0.05.png)
+
+However when I attempt to use digit classification by optimizing the hidden layer  -> output layer weights with a softmax classifier I achieve horrible percentages no matter what run/parameters I use. Here is a sample of the output percentages:
+
+0 = [ 11.09235185]
+1 = [100.        ]
+2 = [  0.        ]
+3 = [  3.03376284]
+4 = [  0.        ]
+
+Still troubleshooting to find problem
