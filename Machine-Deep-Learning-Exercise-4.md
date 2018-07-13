@@ -13,4 +13,6 @@ Next is a grid of 30 randomly sampled Test Images:
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Convolution_AND_Pooling/Picture_folder/30_Sample_Test_Images.png)
 
+As a reminder from our previous exercise this is a picture of the learned features from the self-taught-autoencoder that was repeated for this exercise: ![](http://deeplearning.stanford.edu/wiki/index.php/Exercise:Convolution_and_Pooling)
+
 Update: I have successfully implemented both my convolution and Pooling. The next step after this is to run these convolved and pooled images through a soft-max classifier to optimize the theta weights in order to classify images with a high degree of accuracy. This was also implemented successfully and the theta weights were optimized. When testing our data by feeding forward on the test set with the theta weights the following percentages were obtained:
