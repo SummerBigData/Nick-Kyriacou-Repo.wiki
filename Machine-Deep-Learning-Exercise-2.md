@@ -72,34 +72,37 @@ Beta = 10
 
 
 ############################## UPDATED WIKI SECTION #######################################
-After making some small updates to my cost function for my sparse auto encoder, I have received even better visualizations of the keystrokes which I will show here. All of these visualizations use Rho = 0.05
+After making some small updates to my cost function for my sparse auto encoder, I have received even better visualizations of the keystrokes which I will show here. All of these visualizations use Rho = 0.1
 
-For Lambda = 10, Beta = 0.8
+For Lambda = 0.003, Beta = 3
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_10_Beta_0.8_Rho_0.05.png)
 
-For Lambda = 100, Beta = 0.3 
+For Lambda = 0.03, Beta = 3
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_100_Beta_0.3_Rho_0.05.png)
 
-For Lambda = 10, Beta = 0.3
+For Lambda = 0.3, Beta = 3
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_10_Beta_0.3_Rho_0.05.png)
 
-For Lambda = 100, Beta = 0.03
+For Lambda = 3e-5, Beta = 3
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_100_Beta_0.03_Rho_0.05.png)
 
-For Lambda = 10, Beta = 1.0
+For Lambda = 3e-6, Beta = 3
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_10_Beta_1.0_Rho_0.05.png)
+
+For Lambda = 3e-7, Beta = 3
+
 
 Next when I attempt to classify the MNIST dataset by optimizing the hidden layer  -> output layer weights with a soft-max classifier I achieve excellent percentages using some of the finer tuned parameters. Here is a sample of the output percentages for the following parameters: 
 
 ('Lambda = ', 3e-06)
 ('Beta = ', 3)
 ('Rho = ', 0.1)
-Percentages each number was guessed correctly using a neural network
+Percentages each number was guessed correctly using a neural network. Soft Max was tested on the 0-4 MNIST dataset images. 
 
 0 = [96.74151612]
 
