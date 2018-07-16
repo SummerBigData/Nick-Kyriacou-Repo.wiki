@@ -76,15 +76,14 @@ After making some small updates to my cost function for my sparse auto encoder, 
 
 For Lambda = 0.003, Beta = 3
 
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_10_Beta_0.8_Rho_0.05.png)
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_0.003_Beta_3_Rho_0.1.png)
 
 For Lambda = 0.03, Beta = 3
 
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_100_Beta_0.3_Rho_0.05.png)
-
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_0.03_Beta_3_Rho_0.1.png)
 For Lambda = 0.3, Beta = 3
 
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_10_Beta_0.3_Rho_0.05.png)
+https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_0.3_Beta_3_Rho_0.1.png
 
 For Lambda = 3e-5, Beta = 3
 
