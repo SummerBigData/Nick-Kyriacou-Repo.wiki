@@ -96,14 +96,19 @@ For Lambda = 10, Beta = 1.0
 
 Next when I attempt to classify the MNIST dataset by optimizing the hidden layer  -> output layer weights with a soft-max classifier I achieve excellent percentages using some of the finer tuned parameters. Here is a sample of the output percentages for the following parameters: 
 
-0 = [ 11.09235185]
+('Lambda = ', 3e-06)
+('Beta = ', 3)
+('Rho = ', 0.1)
+Percentages each number was guessed correctly using a neural network
 
-1 = [100.        ]
+0 = [96.74151612]
 
-2 = [  0.        ]
+1 = [97.13734797]
 
-3 = [  3.03376284]
+2 = [89.19100369]
 
-4 = [  0.        ]
+3 = [91.40433861]
+
+4 = [96.02875727]
 
 
