@@ -29,7 +29,8 @@ Theoretically we should see pen-strokes in our image template. However, varying 
 
 
 
-############################## UPDATED WIKI SECTION #######################################
+############################## UPDATED WIKI SECTION ###################################
+
 After making some small updates to my cost function for my sparse auto encoder, I have received even better visualizations of the keystrokes which I will show here. All of these visualizations use Rho = 0.1, because this obtained the best visualizations of the keystrokes
 
 Thus alternating different lambda values while keeping Rho and Beta fixed we created the following image: 
