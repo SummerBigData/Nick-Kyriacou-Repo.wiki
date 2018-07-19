@@ -31,15 +31,15 @@ The next step is an extension of this exercise in which I will attempt to use a 
 
 This exercise was very similar in scope to the previous problem of classifying the images of planes, cars, dogs, and cats. Instead however, we will be classifying the 60,000 sets of handwritten digits provided by the MNIST dataset. The following is a condensed breakdown of the process:
 
-* First I extracted 10,0000 random 15x15 patches of images from the MNIST dataset. Code found here:
+* First I extracted 10,0000 random 15x15 patches of images from the MNIST dataset. Code found [here](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/MNIST_Convolution_AND_Pooling/Extracting_samples.py):
 
-* Next I ran this set of 10k 15x15 images through a sparse autoencoder, and varied the parameters until I achieved suitable visualization of my output layer. One example of good parameters I found were to have a hidden layer of 100 nodes. Lambda = 10, Beta = 0.3, and Rho = 0.05. Code found here: 
+* Next I ran this set of 10k 15x15 images through a sparse autoencoder, and varied the parameters until I achieved suitable visualization of my output layer. One example of good parameters I found were to have a hidden layer of 100 nodes. Lambda = 10, Beta = 0.3, and Rho = 0.05. Code found [here](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/MNIST_Convolution_AND_Pooling/Sparse_Auto_Encoder.py): 
 
-* Thirdly, I took these features found in my sparse auto encoder and ran these features through my CNN_Exercise.py code. In that script I convolved and pooled those features from my sparse autoencoder for both my Test and Training MNIST dataset. These two sets of convolved and pooled features were written to an output file (.out). Code found here: 
+* Thirdly, I took these features found in my sparse auto encoder and ran these features through my CNN_Exercise.py code. In that script I convolved and pooled those features from my sparse autoencoder for both my Test and Training MNIST dataset. These two sets of convolved and pooled features were written to an output file (.out). Code found [here](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/MNIST_Convolution_AND_Pooling/CNN_Exercise.py): 
 
-* After this I ran my Convolved and Pooled features for the Training MNIST dataset through a softmax classifier. Some refinement of parameters was necessary here, but it was found that a lambda parameter on the order of magnitude 1e-4 gives extremely good percentages. Note that I changed the hidden layer size to 36. Code found here:
+* After this I ran my Convolved and Pooled features for the Training MNIST dataset through a softmax classifier. Some refinement of parameters was necessary here, but it was found that a lambda parameter on the order of magnitude 1e-4 gives extremely good percentages. Note that I changed the hidden layer size to 36. Code found [here](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/MNIST_Convolution_AND_Pooling/Soft_Max.py):
 
-* Once the best set of theta values were calculated that optimized the softmax classifer, these optimal thetas values were taken and "fed-forward" once with the Convolved and Pooled MNIST Test set features. From the output layer that was returned it was straightforward to calculated the percentages that each digit was correctly guessed. This step was done together with the softmax classifier. Code found here:
+* Once the best set of theta values were calculated that optimized the softmax classifer, these optimal thetas values were taken and "fed-forward" once with the Convolved and Pooled MNIST Test set features. From the output layer that was returned it was straightforward to calculated the percentages that each digit was correctly guessed. This step was done together with the softmax classifier. Code found [here](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/MNIST_Convolution_AND_Pooling/Soft_Max.py):
 
 Here is the sample output for the softmax classifier with a hidden layer of 100 nodes and a lambda of 1e-4: 
 
