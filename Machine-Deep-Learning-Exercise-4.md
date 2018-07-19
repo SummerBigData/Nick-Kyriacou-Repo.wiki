@@ -41,5 +41,25 @@ This exercise was very similar in scope to the previous problem of classifying t
 
 * Once the best set of theta values were calculated that optimized the softmax classifer, these optimal thetas values were taken and "fed-forward" once with the Convolved and Pooled MNIST Test set features. From the output layer that was returned it was straightforward to calculated the percentages that each digit was correctly guessed. This step was done together with the softmax classifier. Code found [here](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/MNIST_Convolution_AND_Pooling/Soft_Max.py):
 
-Here is the sample output for the softmax classifier with a hidden layer of 100 nodes and a lambda of 1e-4: 
+Here is the sample output for the softmax classifier with a hidden layer of 36 nodes and a lambda of 1e-4: 
+
+99.6938775510204
+
+99.73568281938327
+
+98.06201550387597
+
+98.41584158415841
+
+98.26883910386965
+
+98.20627802690582
+
+97.80793319415449
+
+96.98443579766537
+
+97.94661190965093
+
+96.63032705649157
 
