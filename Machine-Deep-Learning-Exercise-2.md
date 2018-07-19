@@ -28,45 +28,13 @@ So far we have correctly optimized Weights W_1 and B_1 on the 5-9 digit training
 Theoretically we should see pen-strokes in our image template. However, varying the parameters Beta, Lambda, and Rho will all provide different images. Thus a series of tests had to be done to determine the best possible Beta, Lambda, and Rho parameters. The first step was to determine the proper Rho. Although the pictures are not present here it was determined that a Rho of 0.1 gives us the best visualizations. The next step was to fix this Rho value and change for different lambda values to see which value gave us the best visualization image.
 
 
-Thus alternating different lambda values while keeping Rho and Beta fixed we created the following image: (If difficult to read then look at each individual picture)
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Beta_1.0_Rho_0.05.jpg)
-
-From here it was determined that a lambda of 100 obtained the best weights. Afterwards the next step that I am currently doing is to implement the softmax regression and train the W_2 and B_2 weights on 0-4 MNIST digits. Then to see if we can correctly guess the images. 
-
-Currently we are looking at processing images for Rho = 0.05, Lambda = 1.0 or Lambda = 100.0 and changing Beta
-
-First: Lambda = 100.0 & Rho = 0.05
-
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_100_Beta_0.01_Rho_0.05.png)
-Beta = 0.01
-
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_100_Beta_0.1_Rho_0.05.png)
-Beta = 0.1
-
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_100_Beta_10_Rho_0.05.png)
-Beta = 10
-
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_100_Beta_100_Rho_0.05.png)
-Beta = 100
-
-Second)  Lambda = 1.0 & Rho = 0.05
-
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_1_Beta_0.01_Rho_0.05.png)
-Beta = 0.01
-
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_1_Beta_0.1_Rho_0.05.png)
-Beta = 0.1
-
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activation_Units_Lambda_1_Beta_10_Rho_0.05.png)
-Beta = 10
-
-
-
 
 ############################## UPDATED WIKI SECTION #######################################
 After making some small updates to my cost function for my sparse auto encoder, I have received even better visualizations of the keystrokes which I will show here. All of these visualizations use Rho = 0.1, because this obtained the best visualizations of the keystrokes
 
-For Lambda = 0.003, Beta = 3
+Thus alternating different lambda values while keeping Rho and Beta fixed we created the following image: 
+
+For Lambda = 0.003, Beta = 3 (Beta was fixed at 3 because we were given this parameter to use in the sample code)
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Self_Taught_Learning/Picture_Folder/Visualizing_Activations_for_hidden_layer_node_Lamb_0.003_Beta_3_Rho_0.1.png)
 
