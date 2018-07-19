@@ -25,3 +25,6 @@ Class 2 = 75.125 (Cats)
 Class 3 - 70.125 (Dogs)
 
 The next step is an extension of this exercise in which I will attempt to use a combination of Convolution and Pooling and Neural Networks to better classify the MNIST data-set. For this data-set I have successfully convolved and Pooled and am currently working on running data through the softmax classifier and calculating the percentages.
+
+
+Convolution Neural Networks PART 2: MNIST Digit Recognition
