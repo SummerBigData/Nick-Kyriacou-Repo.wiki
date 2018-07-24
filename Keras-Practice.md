@@ -1,5 +1,5 @@
 ## INTRODUCTION
-The purpose of this directory was to gain some practice and experience in using Keras before jumping immediately into my kaggle competition. I decided to take the MNIST data and build two seperate scripts to classify the handwritten digit dataset. All the code for this wiki-page can be found here: 
+The purpose of this directory was to gain some practice and experience in using Keras before jumping immediately into my kaggle competition. I decided to take the MNIST data and build two seperate scripts to classify the handwritten digit dataset. All the code for this wiki-page can be found [here](https://github.com/SummerBigData/Nick-Kyriacou-Repo/tree/master/Keras_Practice): 
 
 In both scripts I used a sequential model and added more layers to my model as I saw fit.
 
