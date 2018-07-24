@@ -23,4 +23,4 @@ This script simply reads in the data and attempts to use a simple neural network
 
 * Third Layer: output nodes = 2 (we classify as either background or signal). Activation function = softmax.
 
-Using this simple 3 layer neural network I achieved accuracies of ~(61%) on the validation set. Obviously this is not an ideal result, but achieving >50% indicates we are obtaining some learning of the dataset. Next we will see how pre-processing the input alters results. 
+Using this simple 3 layer neural network I achieved accuracies of ~(61%) on the validation set. Obviously this is not an ideal result, but achieving >50% indicates we are obtaining some learning of the dataset. Interestingly enough when playing with multiple sizes of the hidden layer of my neural network only at a size of ~1000 nodes did neural network achieve 61% accuracy, with anything smaller the accuracy achieved stayed constant at ~39% (worse than just randomly guessing!!!!). Next we will see how pre-processing the input alters results. 
