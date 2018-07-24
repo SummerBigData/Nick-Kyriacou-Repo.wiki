@@ -11,4 +11,4 @@ We were given a combination of both real data from the LHCb experiment at the LH
 
 In addition to determining whether a specific event was a background or signal there were 2 seperate tests that our model had to pass before it could run on the testing set. These were the [Agreement](https://www.kaggle.com/c/flavours-of-physics#agreement-test) and [Correlation](https://www.kaggle.com/c/flavours-of-physics#correlation-test) tests. The links will give more detail about each test. Scoring for this competition was based on calculating the weighted area under the ROC curve. I am not sure what this means at the moment but will update once I understand more.
 
-Note: For now I have yet to figure out how to make submissions on kaggle, so I will evaluate my model based on a seperate validation set that seperates a portion of the training data.
+Note: For now I have yet to figure out how to make submissions on kaggle, so I will evaluate my model based on a seperate validation set that seperates a portion of the training data. For now I will have 80% of my data as training and evaluate my model on the 20% validation set. 
