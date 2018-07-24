@@ -13,3 +13,14 @@ In addition to determining whether a specific event was a background or signal t
 
 Note: For now I have yet to figure out how to make submissions on kaggle, so I will evaluate my model based on a seperate validation set that seperates a portion of the training data. For now I will have 80% of my data as training and evaluate my model on the 20% validation set. 
 
+## Simple_NN.py 
+
+This script simply reads in the data and attempts to use a simple neural network for classification. To make computations easier we will initially only use a fraction of the dataset (20,000 entries). Additionally I used 20% of the training set for validating the cost function. The script can be found here: 
+
+* First Layer: input nodes = 46 (one for each feature), activation function = sigmoid.
+
+* Second Layer: nodes = 1000, activation function = sigmoid.
+
+* Third Layer: output nodes = 2 (we classify as either background or signal). Activation function = softmax.
+
+Using this simple 3 layer neural network I achieved accuracies of ~(61%) on the validation set. Obviously this is not an ideal result, but achieving >50% indicates we are obtaining some learning of the dataset. Next we will see how pre-processing the input alters results. 
