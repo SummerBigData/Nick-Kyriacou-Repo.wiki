@@ -28,3 +28,6 @@ Using this simple 3 layer neural network I achieved accuracies of ~(61%) on the 
 A 1% increase in prediction accuracy can be achieved when I use rmsprop as my gradient function. 
 
 Next we will see how pre-processing the input alters results. 
+
+When using the MinMaxScaler from the sklearn package (manual page found [here](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html)).
+This function scales and translates each feature individually such that it is in the given between the range (0,1) on the training set. Oddly enough there was no difference when implementing pre-processing of inputs. I still received an accuracy of 61% on the validation set.
