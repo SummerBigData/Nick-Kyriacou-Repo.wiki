@@ -42,3 +42,5 @@ I repeated 2D convolution and pooling
 * Seventh Layer: = 10 nodes, this was our output layer and used a softmax activation function to classify inputs into one of 10 possible digits.
 
 Using this CNN neural network I was able to achieve (~99.3%) accuracy in classifying MNIST digits!!
+
+Now I moved onto my selected Kaggle Competition (Flavours of Physics).
