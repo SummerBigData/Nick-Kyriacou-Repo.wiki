@@ -31,3 +31,5 @@ Next we will see how pre-processing the input alters results.
 
 When using the MinMaxScaler from the sklearn package (manual page found [here](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html)).
 This function scales and translates each feature individually such that it is in the given between the range (0,1) on the training set. Oddly enough there was no difference when implementing pre-processing of inputs. I still received an accuracy of 61% on the validation set.
+
+When submitting I received a weighted AUC of 0.826793 and passed both the agreement and correlation tests. However I rank 621/673 submission on the leaderboard so I clearly have a long way to go!
