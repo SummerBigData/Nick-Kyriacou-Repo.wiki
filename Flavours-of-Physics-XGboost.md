@@ -1,0 +1,1 @@
+After being somewhat discouraged by the failure of my neural network I decided to look into and implement "_Extreme-Gradient Boosting_" (xbg) as this method is mentioned in multiple papers discussing the parameters of this competition. 
