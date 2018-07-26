@@ -4,4 +4,4 @@ Note: It was suggested to eliminate the "SPDhits" feature as this caused many is
 
 To quote the author, "SPDhits was the number of hits in the SPD calorimeter, and this variable was not well simulated in the training data because of the limited understanding of LHCb SPD calorimeter and LHC bunch intensity. In the real life analysis, SPDhits variable needed additional calibration for simulation vs collision data, and the SPDhits distribution in the control samples looked very different from that in the simulation. For passing KS test, SPDhits feature was not suggested."
 
-XGBoosting is used for supervised learning problems, in this case all our training examples are labeled as either signal or background. 
+XGBoosting is used for supervised learning problems, in this case all our training examples are labeled as either signal or background. The xgb package uses a decision tree ensemble model. 
