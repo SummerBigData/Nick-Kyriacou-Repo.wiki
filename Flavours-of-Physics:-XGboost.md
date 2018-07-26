@@ -3,3 +3,5 @@ After being somewhat discouraged by the failure of my neural network I decided t
 Note: It was suggested to eliminate the "SPDhits" feature as this caused many issues for me in passing the KS (Kolmogorov-Smirnoff) Test (Agreement Test). The reason for this is discussed quite nicely in this [article](https://no2147483647.wordpress.com/2015/10/26/yet-another-not-winning-solution-kaggle-flavours-of-physics-for-finding-%CF%84-%E2%86%92-3%CE%BC/). 
 
 To quote the author, "SPDhits was the number of hits in the SPD calorimeter, and this variable was not well simulated in the training data because of the limited understanding of LHCb SPD calorimeter and LHC bunch intensity. In the real life analysis, SPDhits variable needed additional calibration for simulation vs collision data, and the SPDhits distribution in the control samples looked very different from that in the simulation. For passing KS test, SPDhits feature was not suggested."
+
+XGBoosting is used for supervised learning problems, in this case all our training examples are labeled as either signal or background. 
