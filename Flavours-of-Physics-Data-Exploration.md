@@ -12,7 +12,7 @@ Before:
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Before/before_pre_processingFlightDistance.png)
 
 After: 
-https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/After/after_pre_processingFlightDistance.png
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/After/after_pre_processingFlightDistance.png)
 
 Before:
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Before/before_pre_processingVertexChi2.png)
