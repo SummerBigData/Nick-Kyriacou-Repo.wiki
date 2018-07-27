@@ -21,3 +21,5 @@ After:
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/After/after_pre_processingVertexChi2.png)
 
 Next I decided to make a correlation matrix to see how well each feature was correlation to the other, for a NN if many features are strongly correlated this can cause the Network to perform poorly.
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Feature_Correlation_Plot.png)
