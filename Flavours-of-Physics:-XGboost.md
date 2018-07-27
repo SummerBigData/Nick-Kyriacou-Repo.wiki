@@ -4,4 +4,14 @@ Note: It was suggested to eliminate the "SPDhits" feature as this caused many is
 
 To quote the author, "SPDhits was the number of hits in the SPD calorimeter, and this variable was not well simulated in the training data because of the limited understanding of LHCb SPD calorimeter and LHC bunch intensity. In the real life analysis, SPDhits variable needed additional calibration for simulation vs collision data, and the SPDhits distribution in the control samples looked very different from that in the simulation. For passing KS test, SPDhits feature was not suggested."
 
-XGBoosting is used for supervised learning problems, in this case all our training examples are labeled as either signal or background. The xgb package uses a decision tree ensemble model. 
+XGBoosting is used for supervised learning problems, in this case all our training examples are labeled as either signal or background. The xgb package uses a decision tree ensemble model. There were several decisions behind attempting to switch my classification model to decision tree ensembles. 
+
+Typically, the complexity of a classifier can only grow to a certain level before over fitting causes performance to suffer. However, this isn't the case with random decision forests (tree ensembles) as the accuracy nearly increases monotonically as the forest ("size") gets larger. Another advantage is that decision trees are immune to multi-collinearity. For example, if two features are highly correlated (~90%) then when deciding upon whether a "leaf split" should occur only one of these features will be chosen as opposed to using both. 
+
+I succesfully implemented the XGB model to predict for my test set. However when submitting my predictions I receive the following error: "Evaluation Exception: The value 0.102900443352284 is above the agreement threshold of 0.09." This that my classifier is picking features that are poorly modelled in the simulated data, and using the artifacts that a simulation creates to discriminate between my background and signal (real and simulated data). Thus I need to find ways to "bypass" this test. 
+
+However one positive note is that when splitting my initial training data into a train and test set, I can train my model on this reduced training set and achieve about 87% accuracy on the test set (using a treshold of 0.5 for my prediction values). One final thing I wanted to show is that I made a feature importance plot to see what features my decision tree model is emphasizing for classification: 
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/XGB_model_feature_importance.png)
+
+My feature importance graph is the relative contribution of the features corresponding to the model. This is calculated by taking the sum of each features contribution for each given tree in the model.
