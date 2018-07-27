@@ -22,4 +22,6 @@ After:
 
 Next I decided to make a correlation matrix to see how well each feature was correlation to the other, for a NN if many features are strongly correlated this can cause the Network to perform poorly.
 
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Feature_Correlation_Plot.png)
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Feature_Correlation_Plot.png) 
+
+I apologize for the small picture but one can always zoom in. One important thing to note is that it seems most of the features are uncorrelated with each other. (Exception is that I do not know the correlations for the four variables: mass, production, min_ANNmuon, & signal because since I don't have these features in the test set I shouldn't train on them in the training set). If there are many uncorrelated features this is good news because it means that training any kind of classifier (especially NN's) won't suffer from multi-collinearity. Multi-collinearity is bad because it creates redundant information and can skew a model.
