@@ -12,7 +12,7 @@ I succesfully implemented the XGB model to predict for my test set. However when
 
 However one positive note is that when splitting my initial training data into a train and test set, I can train my model on this reduced training set and achieve about 87% accuracy on the test set (using a treshold of 0.5 for my prediction values). One final thing I wanted to show is that I made a feature importance plot to see what features my decision tree model is emphasizing for classification: 
 
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/XGB_model_feature_importance.png)
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/XGB_Feature_Importance.png)
 
 My feature importance graph is the relative contribution of the features corresponding to the model. This is calculated by taking the sum of each features contribution for each given tree in the model.
 
