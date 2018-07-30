@@ -15,3 +15,7 @@ However one positive note is that when splitting my initial training data into a
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/XGB_model_feature_importance.png)
 
 My feature importance graph is the relative contribution of the features corresponding to the model. This is calculated by taking the sum of each features contribution for each given tree in the model.
+
+Now I decided to augment my classification by XGBoost by implementing a random forest tree classifier and averaging the two results. The RF classifier was implemented to help prevent me from over predicting certain events based on mass (and therefore pass the CVM test). 
+
+Here is a small discussion on the difference between RF (Random Forests) and decision trees. While a RF is a collection of decision trees, it doesn't formulate a set of rules that is then used to make the predictions. For example, if we give a decision tree ensemble a set of features and class labels it will generate a set of rules by maximizing the likelihood of classifying correctly on your data. However a RF algorithm will randomly select training samples and features, and from those features randomly selected it will build a decision tree. It replicates this process several times and then averages the results. 
