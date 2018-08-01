@@ -29,3 +29,11 @@ I apologize for the small picture but one can always zoom in. One important thin
 I have now added in the correlation matrix for all 51 variables. Darker shades of red indicate high positive correlations while high negative correlations are given by darker shades of blue. 
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Feature_Importance_All.png)
+
+Now using Tableau: 
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Signal_Mass.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Signal_Mass_Lifted.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Mass_Production_Signal_Colors.png)
