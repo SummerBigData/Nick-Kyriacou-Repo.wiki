@@ -27,3 +27,6 @@ Here is a small discussion on the difference between RF (Random Forests) and dec
 Now I successfully implemented RF trees and decided to use my predictions as a weighted average of the two models outputs. After doing some tinkering to find the best weighted average I chose RF  = 0.2 and XGB = 0.8 as my weights. The following plot details the ROC score as a function of RF weight. As expected when the XGB score increased so did our score (until it reached a maximum at RF XGB = 0.8). Note that at RF = 0 we failed to pass the mass agreement test. My best ROC score was 0.982519 which ranks 507/674 (private) or 414/674 (public)
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Flavours%20of%20Physics%20RF%20%26%20XGB.png)
+
+
+Because of the promising results of XGBoost, I decided to rework my Neural Network and weight it together with XGBoost. Here I ran into several issues with passing the CVM (mass correlation test). After spending some time finding weights that succesfully passed the test and also gave the best score I decided to use 0.65*xgboost + 0.35*NN. With this set of weighted predictions I achieved a ROC score of 0.979248 (still slightly below my best score so far). Now I am going to use Tableau to look further into exploring how correlated my data is with mass. 
