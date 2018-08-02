@@ -37,3 +37,7 @@ Now using Tableau:
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Signal_Mass_Lifted.png)
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Mass_Production_Signal_Colors.png)
+
+Finally we have our best plot which shows mass as a "Golden Feature". This feature alone can almost perfectly simulate between background and signal events.
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Mass_as_Golden_Feature.png)
