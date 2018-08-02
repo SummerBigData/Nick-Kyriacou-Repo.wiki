@@ -4,8 +4,12 @@ While the first edition of Exploration of Data was focused on looking at correla
 
 Here is a plot of the 15 features most highly correlation with Signal:
 
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Highest_Signal_Correlations.png) 
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Highest_Signal_Correlations.png)
 
-Note that because production is ~100% correlation with signal I decided to also see what features were highly correlated with production: 
+Note that because production is ~100% correlation with signal, I decided to also see what features were highly correlated with production: 
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Highest_Production_Correlations.png)
 
 Let us also reference our feature importance plot made using xgboost classifier to see if we can find any similarities. 
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/XGB_Feature_Importance.png)
