@@ -32,9 +32,6 @@ I have now added in the correlation matrix for all 51 variables. Darker shades o
 
 Now using Tableau: 
 
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Signal_Mass.png)
-
-![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Signal_Mass_Lifted.png)
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Mass_Production_Signal_Colors.png)
 
