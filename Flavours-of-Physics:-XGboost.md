@@ -29,4 +29,6 @@ Now I successfully implemented RF trees and decided to use my predictions as a w
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Flavours%20of%20Physics%20RF%20%26%20XGB.png)
 
 
-Because of the promising results of XGBoost, I decided to rework my Neural Network and weight it together with XGBoost. Here I ran into several issues with passing the CVM (mass correlation test). After spending some time finding weights that succesfully passed the test and also gave the best score I decided to use 0.65*xgboost + 0.35*NN. With this set of weighted predictions I achieved a ROC score of 0.979248 (still slightly below my best score so far). Now I am going to use Tableau to look further into exploring how correlated my data is with mass. 
+Because of the promising results of XGBoost, I decided to rework my Neural Network and weight it together with XGBoost. Here I ran into several issues with passing the KS test (signal vs background correlation test). After spending some time finding weights that succesfully passed the test and also gave the best score I decided to use 0.65*xgboost + 0.35*NN. With this set of weighted predictions I achieved a ROC score of 0.979248 (still slightly below my best score so far). Now I am going to use Tableau to look further into exploring how correlated my data is with mass.
+
+Additionally it seems that our xgboost is not able to use certain features very well, such as the isolationtrack variables. Perhaps we can use some engineered features to create better classifications.
