@@ -13,3 +13,19 @@ Note that because production is ~100% correlation with signal, I decided to also
 Let us also reference our feature importance plot made using xgboost classifier to see if we can find any similarities. 
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/XGB_Feature_Importance.png)
+
+Now here are some histograms (with distinctions between the background and signal events) of several features that rank highly in my correlation with signal and production plots.
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/IPSignificance_Signal_Background.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/IP_Signal_Background.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/ISO_SumBDT_Signal_Background.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Iso_SIgnal_Background.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Isolatione_Signal_Background.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/VertexX2_signal_background.png)
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/p0_track_Chi2_Dof.png)
