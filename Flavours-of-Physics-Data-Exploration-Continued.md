@@ -52,4 +52,3 @@ Moving Forward:
 2) Feature engineering? Rework certain features to add more significance to them?
 
 
-https://www.kaggle.com/gaborvecsei/plants-t-sne
