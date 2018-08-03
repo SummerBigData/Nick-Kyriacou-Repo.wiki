@@ -27,15 +27,15 @@ Now here are some histograms (with distinctions between the background and signa
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/ISO_SumBDT_Signal_Background.png)
 
-**ISO_SumBDT **
+**ISO_SumBDT**
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Iso_SIgnal_Background.png)
 
-**Iso ** (Isolation Track Variable)
+**Iso** (Isolation Track Variable)
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Isolatione_Signal_Background.png)
 
-**Isolatione ** (Isolation Track Variable)
+**Isolatione** (Isolation Track Variable)
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/VertexX2_signal_background.png)
 
