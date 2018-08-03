@@ -44,3 +44,9 @@ Now here are some histograms (with distinctions between the background and signa
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/p0_track_Chi2_Dof.png)
 
 **particle_0 track X^2 Dof**
+
+As we can see for some of the more highly correlated (with signal) features there is a strong distinction between background and signal events from the histograms. However, if we simply ignore those features, how will I be able to create a classification system strong enough to get a good weighted ROC score. This is my current dilemma: How to know which features are physically significant to indicate a decay, while also navigating the fact that several variables aren't well simulated.
+
+Moving Forward:
+1) One idea is to use just a single variable of the isolation(a,b,c,d...etc.) track variables as they all have a relatively high correlation to signal and production, but don't seem to be weighted heavily in my decision tree ensemble classifiers. Thus ignoring the rest of those features might reduce my KS score.
+2)
