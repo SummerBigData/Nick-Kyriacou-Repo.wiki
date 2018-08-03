@@ -49,4 +49,4 @@ As we can see for some of the more highly correlated (with signal) features ther
 
 Moving Forward:
 1) One idea is to use just a single variable of the isolation(a,b,c,d...etc.) track variables as they all have a relatively high correlation to signal and production, but don't seem to be weighted heavily in my decision tree ensemble classifiers. Thus ignoring the rest of those features might reduce my KS score.
-2)
+2) Feature engineering? Rework certain features to add more significance to them?
