@@ -6,4 +6,4 @@ To check my additional features against something I did a baseline run with no a
 
 DOCA_Min (and Max) were found for each event respectively by locating the values of the three features "DOCA_one", "DOCA_two", "DOCA_three" and then just taking the lowest or (highest) value of those three features.
 
-"Isolation_Min" (and Max) was found in the same fashion as DOCA_Min (and Max)
+"Isolation_Min" (and Max) was found in the same fashion as DOCA_Min (and Max) by taking the smallest (or largest) value of the following variables for each event "Isolationa", "Isolationb", "Isolationc", "Isolationd", "Isolatione", "Isolationf"
