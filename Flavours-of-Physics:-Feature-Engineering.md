@@ -1,0 +1,9 @@
+To improve my submission score I decided to create some "_new_" features that my model would be free to classify on. This was quite fun to do because while I am not entirely sure of the physical meaning and use of many of these features I got to spend a ton of time exploring and playing around with various parameters. Because I had previously run into issues with passing the correlation test (Receiving a KS score >0.09) in several submissions, I preferred to avoid this issue entirely and just focus on implementing features for a base ML-model that I knew would pass the KS test. Thus I went back to my XGB and RF model and used the following parameters: I had 300 trees in my Random Forest Classifier and 350 trees in my XGB (with a max depth of 6). Interestingly enough for a few submissions using higher numbers of tree sizes (about 450+) I ran into submission errors where I would calculate probabilities > 1 (very odd!!!).
+
+To check my additional features against something I did a baseline run with no added features. This submission received a score of 0.98225. Then after much exploration I discovered three features that most improved my submission score. The features I constructed were:  "Flight_Distance_Significance", "Isolation_Min", "Isolation_Max", "DOCA_Min", & "DOCA_Max".
+
+ "Flight_Distance_Significance" was calculated for each event by taking my "Flight_Distance" feature and dividing by the associated "Flight_Distance_Error".
+
+DOCA_Min (and Max) were found for each event respectively by locating the values of the three features "DOCA_one", "DOCA_two", "DOCA_three" and then just taking the lowest or (highest) value of those three features.
+
+"Isolation_Min" (and Max) was found in the same fashion as DOCA_Min (and Max)
