@@ -11,3 +11,7 @@ To check my additional features against something I did a baseline run with no a
 Some of the motivation for finding the minimum/maximum value across several similar features is that for the features chosen, they all A) seemed to be used quite sparingly in my XGB model (check feature importance plot) and B) they were relatively highly correlated with signal. Thus in combining several features down to a single value I hoped to increase my ROC score by allowing it more meaningful parameters and to hopefully decrease my KS score as well by limiting over-classification based strictly on signal. 
 
 Now that we have discussed how these features were created we can quickly explain results. 
+
+![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Feature_Engineering_Part1.png)
+
+In conclusion the following features chosen in tandem most greatly increased my ROC score (Flight_Dist_Sig, Isolation_Min, and DOCA_Max) used together achieved a submission score of 0.982516 which is 0.000266 higher than my best submission score so far!
