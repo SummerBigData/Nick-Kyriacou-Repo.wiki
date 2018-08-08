@@ -4,6 +4,10 @@ To check my additional features against something I did a baseline run with no a
 
  "Flight_Distance_Significance" was calculated for each event by taking my "Flight_Distance" feature and dividing by the associated "Flight_Distance_Error".
 
-DOCA_Min (and Max) were found for each event respectively by locating the values of the three features "DOCA_one", "DOCA_two", "DOCA_three" and then just taking the lowest or (highest) value of those three features.
+"DOCA_Min" (and Max) were found for each event respectively by locating the values of the three features "DOCA_one", "DOCA_two", "DOCA_three" and then just taking the lowest (or highest) value of those three features.
 
 "Isolation_Min" (and Max) was found in the same fashion as DOCA_Min (and Max) by taking the smallest (or largest) value of the following variables for each event "Isolationa", "Isolationb", "Isolationc", "Isolationd", "Isolatione", "Isolationf"
+
+Some of the motivation for finding the minimum/maximum value across several similar features is that for the features chosen, they all A) seemed to be used quite sparingly in my XGB model (check feature importance plot) and B) they were relatively highly correlated with signal. Thus in combining several features down to a single value I hoped to increase my ROC score by allowing it more meaningful parameters and to hopefully decrease my KS score as well by limiting over-classification based strictly on signal. 
+
+Now that we have discussed how these features were created we can quickly explain results. 
