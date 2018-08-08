@@ -14,4 +14,4 @@ Now that we have discussed how these features were created we can quickly explai
 
 ![](https://github.com/SummerBigData/Nick-Kyriacou-Repo/blob/master/Flavours_of_Physics/Picture_Folder/Feature_Engineering_Part1.png)
 
-In conclusion the following features chosen in tandem most greatly increased my ROC score (Flight_Dist_Sig, Isolation_Min, and DOCA_Max) used together achieved a submission score of 0.982516 which is 0.000266 higher than my best submission score so far! This places me at 507/674
+In conclusion the following features chosen in tandem most greatly increased my ROC score (Flight_Dist_Sig, Isolation_Min, and DOCA_Max) used together achieved a submission score of 0.982516 which is 0.000266 higher than my best submission score so far! This places me at 507/674. I am going to continue experimenting with various other features.
