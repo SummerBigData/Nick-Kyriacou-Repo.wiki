@@ -1,1 +1,1 @@
-sdgsd
+In response to viewing [this](https://www.kaggle.com/rakhlin/abcde) article on the discussion threads I became interested in understanding what this method was doing, from a ML perspective.
