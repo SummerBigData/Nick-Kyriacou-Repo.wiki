@@ -11,4 +11,6 @@ Next if we have the total momentum all we need is velocity to find the estimated
 
 However there is a seperate way to also calculate the mass that involves find the energies of each of the decay products. 
 
-To find the energy of each of the decay products, first let us recognize that relativistically Energy^2 =  (pc) ^2 + (mass * c^2 )^2
+To find the energy of each of the decay products, first let us recognize that (from relativity) Energy^2 =  (pc) ^2 + (mass * c^2 )^2
+
+Thus we can calculate each of the energies of the decay products using the reconstructed total momentum of each decay product as found above as well as taking the mass of the muon to be 105.658 MeV/c^22. Thus once we have the energies of each of the decay products we can simply sum them up to find energy of the mother particle (because energy is a conserved quantity).
