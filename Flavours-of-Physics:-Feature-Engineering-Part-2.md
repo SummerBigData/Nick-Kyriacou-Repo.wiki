@@ -6,3 +6,9 @@ The momenta in the z-direction can be calculated using: p_z = Sqrt( p_total * p_
 Using the above formula I calculated each of the particles momentum in the z-directions.
 
 Then we can sum up these to find the total momentum in the z-direction of the decay products = total z-momentum of the mother particle due to conservation of energy. Additionally because we already were given the transverse momentum of the tau particle we can find the total momentum of the tau particle by using: p = Sqrt( pt * pt + pz * pz )
+
+Next if we have the total momentum all we need is velocity to find the estimated mass through p = mv. We are given the features FlightDistance (distance from Tau to the primary vertex) and LifeTime. It follows v = FlightDistance/LifeTime, and thus we can get an estimate of the mass. 
+
+However there is a seperate way to also calculate the mass that involves find the energies of each of the decay products. 
+
+To find the energy of each of the decay products, first
