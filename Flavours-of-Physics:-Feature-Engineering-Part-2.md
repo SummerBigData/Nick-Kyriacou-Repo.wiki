@@ -11,4 +11,4 @@ Next if we have the total momentum all we need is velocity to find the estimated
 
 However there is a seperate way to also calculate the mass that involves find the energies of each of the decay products. 
 
-To find the energy of each of the decay products, first
+To find the energy of each of the decay products, first let us recognize that relativistically Energy^2 =  pc * pc + (mass * c) * (mass * c)
