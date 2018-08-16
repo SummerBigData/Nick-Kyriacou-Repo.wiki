@@ -2,5 +2,5 @@ After having some great success with my own feature engineering models in improv
 
 we are given the total momenta and the transverse momenta of each of the decay products (p0,1,2_p & p0,1,2_pt).
 
-The momenta in the z-direction can be calculated using: p_z = Sqrt( p_total**p_total) - p_t*p_t)
+The momenta in the z-direction can be calculated using: p_z = Sqrt( p_total*p_total) - p_t*p_t)
 Using the above formula I calculated each of the particles momentum in the z-directions.
