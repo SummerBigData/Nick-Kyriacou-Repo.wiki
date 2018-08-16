@@ -4,3 +4,5 @@ we are given the total momenta and the transverse momenta of each of the decay p
 
 The momenta in the z-direction can be calculated using: p_z = Sqrt( p_total * p_total - p_t * p_t)
 Using the above formula I calculated each of the particles momentum in the z-directions.
+
+Then we can sum up these to find the total momentum in the z-direction of the decay products = total z-momentum of the mother particle due to conservation of energy. Additionally because we already were given the transverse momentum of the tau particle we can find the total momentum of the tau particle by using: p = Sqrt( pt * pt + pz * pz )
